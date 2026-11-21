@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Lawer</h1>
+<h1 align="center">Hi 👋, I'm Aso</h1>
 <h3 align="center"> Information Technology Consultant & AI/ML Engineering</h3>
 
 <p align="center">
