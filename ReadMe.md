@@ -1,71 +1,93 @@
-# Hey, I'm Aso 👋
+<h1 align="center">Hey, I'm Aso 👋</h1>
 
-<p>
-  <a href="https://www.linkedin.com/in/lawer007"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:laweryounes635@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.instagram.com/lawer.krg/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://drive.google.com/file/d/1U1EjmV97nqqTM-9Nasx-3oRakKmJzcpO/view?usp=sharing"><img src="https://img.shields.io/badge/CV-333333?style=flat-square&logo=googledrive&logoColor=white" alt="CV" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Asosport&label=views&color=555555&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Asosport?style=flat-square&label=followers&color=555555" alt="Followers" />
+<p align="center">
+  <a href="https://github.com/Asosport">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=520&lines=AI+%26+full-stack+developer;Programming+since+2020;Homelabs%2C+virtualization+and+security;Building+things+with+LLMs" alt="Typing intro" />
+  </a>
 </p>
 
-IT consultant in Stockholm, working where infrastructure meets AI. I like taking
-things apart to see how they work: an old desktop became a Proxmox host, a pile
-of meeting notes became an AI copilot.
+<p align="center">
+  <a href="https://www.linkedin.com/in/lawer007"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:laweryounes635@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://drive.google.com/file/d/1U1EjmV97nqqTM-9Nasx-3oRakKmJzcpO/view?usp=sharing"><img src="https://img.shields.io/badge/CV-30363D?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV" /></a>
+  <a href="https://www.instagram.com/lawer.krg/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
-Open source contributor: I build in the open and I'm always up for jumping into
-other people's projects. Ask me about virtualization, that's the rabbit hole I
-know best.
+I've been programming since 2020. I've interned twice at **Sogeti (part of
+Capgemini)**: first as a full-stack developer, then as an AI engineer, where I
+built a multi-agent meeting copilot that became [Kompass](https://github.com/Asosport/Kompass).
+Outside of work I run a homelab and break things on purpose to learn how they work.
 
-## 🚧 Building
+## 💼 Experience
 
-- **[Kompass](https://github.com/Asosport/Kompass)**: AI engagement copilot for consultants. Live meeting transcription, real-time clarifying questions, and drafted follow-ups, plans and status updates. Started as an internship project at Sogeti (Capgemini), shipped as v1.0.<br/>`Python` `FastAPI` `React` `faster-whisper` `Qdrant` `Docker`
-- **[Virtualization Homelab](https://github.com/Asosport/Virtualization-Homelab)**: Proxmox lab on a hand-me-down desktop, with an OPNsense firewall, Kali, and a Metasploitable target fenced off from the internet. Documented, including everything that broke.<br/>`Proxmox` `OPNsense` `Kali` `Networking`
+| Role | Where | When |
+|---|---|---|
+| AI Engineer Intern | Sogeti (Capgemini) | Dec 2025 – Jun 2026 |
+| Full-Stack Developer Intern | Sogeti (Capgemini) | Nov 2024 – Apr 2025 |
+| CS50: Introduction to Computer Science | Harvard (edX) | 2026 |
 
-## 🤝 Open source
+## 🚧 Projects
 
-Looking for projects in infrastructure, self-hosting and AI tooling to
-contribute to. If you maintain something in that space and have a
-`good first issue`, send it my way.
-
-<!-- Add projects here as your PRs get merged, t8y2-style:
-- **[owner/repo](https://github.com/owner/repo)**: what you did <img src="https://img.shields.io/github/stars/owner/repo?style=social" height="16" />
--->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Asosport/Kompass">🧭 Kompass</a></h3>
+      AI engagement copilot for consultants. Transcribes meetings live, asks the clarifying questions you forgot, then drafts the follow-up email, plan and status updates.
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=py,fastapi,react,tailwind,docker" height="32" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Asosport/Virtualization-Homelab">🖥️ Virtualization Homelab</a></h3>
+      Proxmox on a hand-me-down desktop. OPNsense firewall, Kali attacker box and a Metasploitable target walled off from the internet. Documented, including everything that broke.
+      <br/><br/>
+      <img src="./assets/icons/proxmox.svg" height="32" /> <img src="./assets/icons/opnsense.svg" height="32" /> <img src="https://skillicons.dev/icons?i=kali,linux" height="32" />
+    </td>
+  </tr>
+</table>
 
 ## 🛠 Stack
 
-**Languages**<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+**Languages**
 
-**AI & backend**<br/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+<p>
+  <img src="https://skillicons.dev/icons?i=py" height="48" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=c" height="48" alt="C" title="C" />
+  <img src="https://skillicons.dev/icons?i=java" height="48" alt="Java" title="Java" />
+  <img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript" title="JavaScript" />
+</p>
 
-**Frontend**<br/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+**AI & backend**
 
-**Infrastructure & security**<br/>
-<img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" />
-<img src="https://img.shields.io/badge/OPNsense-D94F00?style=flat-square&logo=opnsense&logoColor=white" />
-<img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi" height="48" alt="FastAPI" title="FastAPI" />
+  <img src="./assets/icons/claude.svg" height="48" alt="Claude" title="Claude" />
+  <img src="./assets/icons/qdrant.svg" height="48" alt="Qdrant" title="Qdrant" />
+  <img src="https://skillicons.dev/icons?i=sqlite" height="48" alt="SQLite" title="SQLite" />
+</p>
 
-## 🌱 Right now
+**Frontend**
 
-- Learning: building properly with LLMs and agents
-- Next for the lab: 16 GB RAM, an SSD, and VLANs
-- Fun fact: multilingual
+<p>
+  <img src="https://skillicons.dev/icons?i=react" height="48" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=vite" height="48" alt="Vite" title="Vite" />
+  <img src="https://skillicons.dev/icons?i=tailwind" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+</p>
 
-> Lock in.
+**Infrastructure & security**
+
+<p>
+  <img src="./assets/icons/proxmox.svg" height="48" alt="Proxmox" title="Proxmox" />
+  <img src="./assets/icons/opnsense.svg" height="48" alt="OPNsense" title="OPNsense" />
+  <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" title="Docker" />
+  <img src="https://skillicons.dev/icons?i=kali" height="48" alt="Kali Linux" title="Kali Linux" />
+  <img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux" title="Linux" />
+  <img src="https://skillicons.dev/icons?i=azure" height="48" alt="Azure" title="Azure" />
+</p>
+
+## 🐍 Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asosport/asosport/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Asosport/asosport/output/snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Asosport/asosport/output/snake.svg" />
+</picture>
