@@ -1,42 +1,31 @@
-<h1 align="center">Hey, I'm Aso 👋</h1>
+# Hey, I'm Aso
 
-<p align="center">
-  <a href="https://github.com/Asosport">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=520&lines=AI+%C2%B7+Virtualization+%C2%B7+Cybersecurity;Programming+since+2020;Building+with+LLMs+and+agents;Breaking+my+own+homelab+on+purpose" alt="Typing intro" />
-  </a>
-</p>
-
-<p align="center">
+<p>
   <a href="mailto:laweryounes635@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.instagram.com/lawer.krg/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-I work across three things: **AI**, **virtualization** and **cybersecurity**.
-I've been programming since 2020. I've interned twice at **Sogeti (part of
-Capgemini)**: first as a full-stack developer, then as an AI engineer, where I
-built a multi-agent meeting copilot that became [Kompass](https://github.com/Asosport/Kompass).
-On the infrastructure side I run a Proxmox homelab with an isolated attack lab, where I practise security by breaking things on purpose.
+I work with **AI**, **virtualization** and **cybersecurity**, and I've been
+programming since 2020. Open source contributor: I build in the open and
+everything I make ends up here.
 
-## 💼 Experience
+- **AI engineer intern at Capgemini.** Built [Kompass](https://github.com/Asosport/Kompass), a multi-agent copilot that transcribes client meetings live, flags open questions while the client is still in the room, and drafts the follow-ups and project plans.
+- **Full-stack developer intern at Capgemini.** React frontends on top of Node.js and MySQL backends.
+- **Tech consultant.** Technical delivery for around 75 clients: took 45+ sites from finished design to live, built the deploy pipeline (GitHub Actions on every push), and migrated domains and DNS across 9 registrars without breaking anyone's email.
+- **Homelab.** Proxmox with an OPNsense firewall and an isolated attack lab, Kali against a deliberately vulnerable target, where I practise security by breaking things on purpose.
 
-| Role | Where | When |
-|---|---|---|
-| AI Engineer Intern | Sogeti (Capgemini) | Dec 2025 – Jun 2026 |
-| Full-Stack Developer Intern | Sogeti (Capgemini) | Nov 2024 – Apr 2025 |
-| CS50: Introduction to Computer Science | Harvard (edX) | 2026 |
-
-## 🚧 Projects
+## Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Asosport/Kompass">🧭 Kompass</a></h3>
+      <h3><a href="https://github.com/Asosport/Kompass">Kompass</a></h3>
       AI engagement copilot for consultants. Transcribes meetings live, asks the clarifying questions you forgot, then drafts the follow-up email, plan and status updates.
       <br/><br/>
       <img src="https://skillicons.dev/icons?i=py,fastapi,react,tailwind,docker" height="32" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Asosport/Virtualization-Homelab">🖥️ Virtualization Homelab</a></h3>
+      <h3><a href="https://github.com/Asosport/Virtualization-Homelab">Virtualization Homelab</a></h3>
       Proxmox on a hand-me-down desktop. OPNsense firewall, Kali attacker box and a Metasploitable target walled off from the internet. Documented, including everything that broke.
       <br/><br/>
       <img src="./assets/icons/proxmox.svg" height="32" /> <img src="./assets/icons/opnsense.svg" height="32" /> <img src="https://skillicons.dev/icons?i=kali,linux" height="32" />
@@ -44,7 +33,7 @@ On the infrastructure side I run a Proxmox homelab with an isolated attack lab, 
   </tr>
 </table>
 
-## 🛠 Stack
+## Stack
 
 **Languages**
 
@@ -77,16 +66,9 @@ On the infrastructure side I run a Proxmox homelab with an isolated attack lab, 
 <p>
   <img src="./assets/icons/proxmox.svg" height="48" alt="Proxmox" title="Proxmox" />
   <img src="./assets/icons/opnsense.svg" height="48" alt="OPNsense" title="OPNsense" />
+  <img src="https://skillicons.dev/icons?i=githubactions" height="48" alt="GitHub Actions" title="GitHub Actions" />
   <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" title="Docker" />
   <img src="https://skillicons.dev/icons?i=kali" height="48" alt="Kali Linux" title="Kali Linux" />
   <img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux" title="Linux" />
   <img src="https://skillicons.dev/icons?i=azure" height="48" alt="Azure" title="Azure" />
 </p>
-
-## 🐍 Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Asosport/asosport/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Asosport/asosport/output/snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Asosport/asosport/output/snake.svg" />
-</picture>
