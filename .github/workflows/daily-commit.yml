@@ -1,0 +1,37 @@
+name: Daily commit
+
+on:
+  schedule:
+    - cron: "17 10 * * *" # 10:17 UTC every day (11:17 / 12:17 Stockholm)
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-commit
+  cancel-in-progress: false
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Append today's entry and push
+        run: |
+          # The graph credits commits by AUTHOR EMAIL, so author as Asosport's
+          # GitHub noreply address, not the github-actions bot.
+          git config user.name "Asosport"
+          git config user.email "79921629+Asosport@users.noreply.github.com"
+
+          today="$(date -u +%F)"
+          mkdir -p .github/activity
+          if grep -qx "$today" .github/activity/log.txt 2>/dev/null; then
+            echo "Already committed for $today"; exit 0
+          fi
+          echo "$today" >> .github/activity/log.txt
+
+          git add .github/activity/log.txt
+          git commit -m "chore: daily log $today"
+          git push
