@@ -6,7 +6,7 @@
 </p>
 
 I work with **AI**, **virtualization** and **cybersecurity**, and I've been
-programming since 2020. Open source contributor: I build in the open and
+playing and studying Virtualization since 2020. Open source contributor: I build in the open and
 everything I make ends up here.
 
 - **AI engineer intern at Capgemini.** Built [Kompass](https://github.com/Asosport/Kompass), a multi-agent copilot that transcribes client meetings live, flags open questions while the client is still in the room, and drafts the follow-ups and project plans.
