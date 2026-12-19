@@ -2,21 +2,21 @@
 
 <p align="center">
   <a href="https://github.com/Asosport">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=520&lines=AI+%26+full-stack+developer;Programming+since+2020;Homelabs%2C+virtualization+and+security;Building+things+with+LLMs" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=520&lines=AI+%C2%B7+Virtualization+%C2%B7+Cybersecurity;Programming+since+2020;Building+with+LLMs+and+agents;Breaking+my+own+homelab+on+purpose" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lawer007"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:laweryounes635@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://drive.google.com/file/d/1U1EjmV97nqqTM-9Nasx-3oRakKmJzcpO/view?usp=sharing"><img src="https://img.shields.io/badge/CV-30363D?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV" /></a>
   <a href="https://www.instagram.com/lawer.krg/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
+I work across three things: **AI**, **virtualization** and **cybersecurity**.
 I've been programming since 2020. I've interned twice at **Sogeti (part of
 Capgemini)**: first as a full-stack developer, then as an AI engineer, where I
 built a multi-agent meeting copilot that became [Kompass](https://github.com/Asosport/Kompass).
-Outside of work I run a homelab and break things on purpose to learn how they work.
+On the infrastructure side I run a Proxmox homelab with an isolated attack lab, where I practise security by breaking things on purpose.
 
 ## 💼 Experience
 
