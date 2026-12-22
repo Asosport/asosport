@@ -1,7 +1,7 @@
 # Hi
 
 <p>
-  <img src="https://img.shields.io/badge/Discord-arorq-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: arorq" title="Discord: arorq" />
+  <a href="https://discord.com/users/633376693633024013"><img src="https://img.shields.io/badge/Discord-arorq-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: arorq" title="Discord: arorq" /></a>
   <a href="https://www.instagram.com/lawer.krg/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
