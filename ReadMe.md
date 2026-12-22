@@ -1,13 +1,13 @@
-# Hey, I'm Aso
+# Hi
 
 <p>
   <a href="mailto:laweryounes635@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.instagram.com/lawer.krg/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-I work with **AI**, **virtualization** and **cybersecurity**, and I've been
+I work mainly with **AI**, **virtualization** and **cybersecurity**, and I've been
 playing and studying Virtualization since 2020. Open source contributor: I build in the open and
-everything I make ends up here.
+everything I make ends up here. Open for contact or questions
 
 - **AI engineer intern at Capgemini.** Built [Kompass](https://github.com/Asosport/Kompass), a multi-agent copilot that transcribes client meetings live, flags open questions while the client is still in the room, and drafts the follow-ups and project plans.
 - **Full-stack developer intern at Capgemini.** React frontends on top of Node.js and MySQL backends.
